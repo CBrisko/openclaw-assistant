@@ -17,7 +17,7 @@ Early build — work in progress.
 - **Apple Calendar & Reminders.** Reads and writes events and reminders
   natively, including checking for conflicts before it creates anything.
 - **Smart-home control.** Talks to the hardware side of the house — see the
-  [HomeKit Sensor Bridge](../homekit-sensor-bridge).
+  [HomeKit Arduino Bridge](../homekit-arduino-bridge).
 - **Local by design.** No account, no subscription, and my calendar and
   messages stay on the machine they came from.
 
